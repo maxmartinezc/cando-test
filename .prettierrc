@@ -1,0 +1,15 @@
+{
+    "trailingComma": "es5",
+    "semi": true,
+    "arrowParens": "always",
+    "overrides": [{
+        "files": ["*.json"],
+        "options": {
+            "parser": "jsonc",
+            "quoteProps": "preserve",
+            "singleQuote": false,
+            "trailingComma": "none"
+        }
+    }
+    ]
+}
