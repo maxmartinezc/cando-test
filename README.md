@@ -210,6 +210,8 @@ await todoApiNetworkMock
 
 ## Running Tests
 
+> **Note** — this repository is a structural reference for the CANDO-TEST framework, not a runnable end-to-end suite. There is no `baseURL`, no `webServer`, and no application behind the Page Objects, so `npx playwright test` will report every Assessment as failed out of the box. That is expected. To exercise the suite, point [playwright.config.ts](./playwright.config.ts) at a real Todo application (set `use.baseURL`, optionally add a `webServer` block) and ensure the routes mocked under each domain's `networkMocks/` match what that application calls.
+
 ```bash
 # All browsers
 npx playwright test
